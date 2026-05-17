@@ -1,0 +1,2 @@
+so we have cd, ls, mkdir, htop, rm, chown, chmod yak dozvil,groupadd, useradd, id _username_ or _group name_, same shit for delete:
+userdel, groupdel, we have cat, nano, touch, apt install for debian-based, pacman -S for arch, linux is cool!:) 
